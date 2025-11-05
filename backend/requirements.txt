@@ -1,0 +1,39 @@
+# FastAPI and Server
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.18
+
+# Database
+sqlalchemy==2.0.36
+alembic==1.14.0
+psycopg2-binary==2.9.10
+
+# Environment and Config
+python-dotenv==1.0.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# Web Scraping and Data Fetching
+requests==2.31.0
+beautifulsoup4==4.12.3
+feedparser==6.0.11
+lxml==5.1.0
+
+# Scheduling
+apscheduler==3.10.4
+
+# Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dateutil==2.8.2
+
+# AI/ML (for future integration)
+# These are placeholder libraries you can use
+# Add your specific LLM API client here when ready
+openai==1.10.0  # If using OpenAI API
+anthropic==0.8.1  # If using Anthropic API
+
+# Utilities
+markdown==3.5.2
+PyYAML==6.0.1
+httpx==0.26.0
